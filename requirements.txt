@@ -1,0 +1,18 @@
+# CENG599 Q3 - Attention and Transformer Foundations (PubMedQA)
+# Original environment: Python 3.13.11, CPU
+# Install: python -m pip install -r requirements.txt
+# Versions pinned where recorded in the notebook's execution output.
+
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+torch==2.13.0+cpu
+transformers==5.23.0
+numpy==2.4.6
+pandas==2.3.3
+scikit-learn==1.8.0
+matplotlib
+seaborn
+joblib
+ipython
+ipykernel
+jupyter

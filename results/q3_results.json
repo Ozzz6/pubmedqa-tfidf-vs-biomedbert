@@ -1,0 +1,132 @@
+{
+  "protocol": "official PubMedQA test split (500 held-out PMIDs)",
+  "seed": 42,
+  "labels": [
+    "yes",
+    "no",
+    "maybe"
+  ],
+  "n_dev_pool": 500,
+  "n_test": 500,
+  "max_length": 512,
+  "encoder": "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract",
+  "tfidf": {
+    "best_params": {
+      "clf__C": 1.0,
+      "clf__class_weight": "balanced"
+    },
+    "metrics": {
+      "accuracy": 0.556,
+      "macro_f1": 0.38477949223317776,
+      "weighted_f1": 0.5185734469479896,
+      "per_class_f1": {
+        "yes": 0.668769716088328,
+        "no": 0.42105263157894735,
+        "maybe": 0.06451612903225806
+      },
+      "confusion_matrix": [
+        [
+          212,
+          61,
+          3
+        ],
+        [
+          103,
+          64,
+          2
+        ],
+        [
+          43,
+          10,
+          2
+        ]
+      ]
+    }
+  },
+  "pubmedbert": {
+    "best_params": {
+      "clf__C": 0.01,
+      "clf__class_weight": null
+    },
+    "metrics": {
+      "accuracy": 0.58,
+      "macro_f1": 0.4176181706393005,
+      "weighted_f1": 0.5537479681465279,
+      "per_class_f1": {
+        "yes": 0.6988352745424293,
+        "no": 0.4695121951219512,
+        "maybe": 0.08450704225352113
+      },
+      "confusion_matrix": [
+        [
+          210,
+          61,
+          5
+        ],
+        [
+          84,
+          77,
+          8
+        ],
+        [
+          31,
+          21,
+          3
+        ]
+      ]
+    }
+  },
+  "cost": {
+    "tfidf_search_s": 16.4990198998712,
+    "tfidf_embed_train_s": 0.5074926000088453,
+    "tfidf_refit_s": 0.08016860019415617,
+    "tfidf_features": 13279,
+    "bert_params_m": 109.48224,
+    "bert_embed_train_s": 276.7165664001368,
+    "pubmedbert_search_s": 3.617074399953708,
+    "bert_refit_s": 0.10788789996877313,
+    "tfidf_embed_test_s": 0.28187639988027513,
+    "tfidf_predict_s": 0.0033319001086056232,
+    "bert_embed_test_s": 254.75739819998853,
+    "bert_predict_s": 0.021113799884915352
+  },
+  "majority": {
+    "accuracy": 0.552,
+    "macro_f1": 0.2371134020618557,
+    "weighted_f1": 0.392659793814433,
+    "per_class_f1": {
+      "yes": 0.711340206185567,
+      "no": 0.0,
+      "maybe": 0.0
+    },
+    "confusion_matrix": [
+      [
+        276,
+        0,
+        0
+      ],
+      [
+        169,
+        0,
+        0
+      ],
+      [
+        55,
+        0,
+        0
+      ]
+    ]
+  },
+  "model_revision": null,
+  "batch_size": 4,
+  "cv_folds": 5,
+  "device": "cpu",
+  "versions": {
+    "python": "3.13.11",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "sklearn": "1.8.0",
+    "torch": "2.13.0+cpu",
+    "transformers": "5.23.0"
+  }
+}

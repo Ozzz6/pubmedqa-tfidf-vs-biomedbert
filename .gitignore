@@ -1,0 +1,19 @@
+# Locally generated artifacts and credentials
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+local_outputs/
+notebooks/figures/
+notebooks/results/
+notebooks/q1_results/
+notebooks/cache/
+*.pt
+*.pth
+*.safetensors
+*.joblib
+*.pkl
+*.npz
+*.zip
